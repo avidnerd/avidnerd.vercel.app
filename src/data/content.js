@@ -21,6 +21,31 @@ export const about = [
 ];
 
 export const work = [
+  {
+    id: "4track",
+    name: "4-Track",
+    role: "AI vocal harmony & group practice",
+    period: "Nov 2026",
+    blurb:
+      "Judge's Choice Award at the Cube Buildathon. A browser-based app that turns any song or voice recording into harmony parts sung in the singer's own voice, so a choir, a cappella group or worship team can learn their parts from one shared link. The AI does the listening; the harmonies come from an explainable optimiser the singer can steer, built to help people make music rather than replace them.",
+    bullets: [
+      "Built an audio pipeline that separates the voice from the music with Demucs (htdemucs_ft vocals model), raising vocal separation quality from 9.4 to 10.2 dB SDR on MUSDB18, then finds the beat, melody, chords and key.",
+      "Generated harmony parts by re-pitching the singer's own recording (PSOLA), keeping their exact timing and words so every part sounds like one continuous human voice.",
+      "Implemented a harmony writer that picks the lowest-cost arrangement using measured dissonance against what is actually playing, across close harmony, four-part SATB, rounds, canons, echoes and riffs.",
+      "Trained a harmony model on 2,165 real arrangements that matched the reference note exactly 38% of the time on a 357-piece, 18,000-note benchmark, against 13% for the rule-based approach.",
+      "Used Whisper to transcribe lyrics with word timestamps and line each syllable up with the note being sung, powering a karaoke view for every part.",
+      "Built shareable practice links on Vercel Blob that open in any browser with no account, plus a benchmark suite (pitch, key, chords, harmony, rendering) that measures every change against a saved baseline.",
+    ],
+    badge: {
+      text: "Judge's Choice Award, Cube Buildathon",
+    },
+    tags: ["demucs", "whisper", "psola", "vercel"],
+    links: [{ label: "live demo", href: "https://4track-harmony.vercel.app" }],
+    image: "/img/work/4-track.jpg",
+    imageAlt:
+      "The four members of the 4-Track team standing together, holding the Judge's Choice certificate from the Cube Buildathon.",
+    imageCaption: "My team and me receiving the Judge's Choice Award at the Cube Buildathon.",
+  },
     {
     id: "scrubplus",
     name: "Scrub+",
@@ -191,6 +216,10 @@ export const research = [
 ];
 
 export const honors = [
+  {
+    title: "Cube Buildathon 2026",
+    detail: "Judge's Choice Award for 4-Track, an AI vocal harmony and group practice app.",
+  },
   {
     title: "HackNC 2026",
     detail: "First place for Scrub+, a touchless 3D medical imaging and surgical planning platform.",
